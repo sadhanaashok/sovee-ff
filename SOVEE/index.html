@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sovee Enterprises | Building Infrastructure. Delivering Excellence.</title>
+<meta name="description" content="Sovee Enterprises has delivered construction and National Highway (NH) works, construction materials, and manpower services since 1998. ISO 9001:2015 certified.">
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Instrument+Sans:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&family=Source+Code+Pro:wght@500;600&family=Material+Symbols+Outlined:wght@400" rel="stylesheet">
+<style>
+:root{--navy:#0b1f3a;--navy2:#183152;--gold:#cea63d;--gold2:#b8922a;--blue:#1d4ed8;--ice:#d5e3ff;--tint:#eef3ff;--line:#c4c6cf;--ease:cubic-bezier(.22,.8,.3,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font:400 16px/1.6 'Instrument Sans',sans-serif;color:var(--navy);background:#fff;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3,.jk{font-family:'Plus Jakarta Sans',sans-serif}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+.mono{font-family:'Source Code Pro',monospace}
+.ms{font-family:'Material Symbols Outlined';font-weight:400;font-style:normal;line-height:1;font-size:20px;display:inline-block;-webkit-font-feature-settings:'liga';font-feature-settings:'liga'}
+.wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+section{position:relative}
+.pad{padding:96px 0}
+.eye{display:flex;align-items:center;gap:8px;font:600 12px 'Instrument Sans';letter-spacing:.6px;text-transform:uppercase;color:var(--blue)}
+.eye.g{color:var(--gold)}.eye.g:before{content:"";width:24px;height:2px;background:var(--gold)}
+.eye.b:before{content:"";width:24px;height:2px;background:var(--blue)}
+h2{font-size:44px;line-height:52px;letter-spacing:-1px;font-weight:700;margin-top:12px}
+.lead{color:#44474e;font-size:18px;line-height:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:99px;font:600 14px 'Instrument Sans';letter-spacing:.25px;border:1px solid transparent;cursor:pointer;transition:transform .3s var(--ease),background .3s,box-shadow .3s,border-color .3s}
+.btn:hover{transform:translateY(-2px)}
+.btn .ms{font-size:16px;transition:transform .3s var(--ease)}.btn:hover .ms{transform:translateX(3px)}
+.b1{background:var(--blue);color:#fff}.b1:hover{background:#1e40af;box-shadow:0 10px 24px -6px rgba(29,78,216,.6)}
+.b2{background:rgba(11,31,58,.7);border-color:rgba(255,255,255,.35);color:#fff}.b2:hover{background:rgba(255,255,255,.12);border-color:#fff}
+.bd{background:var(--navy);color:#fff}.bd:hover{background:var(--navy2);box-shadow:0 10px 24px -8px rgba(11,31,58,.5)}
+.bo{background:#fff;border-color:var(--line);color:var(--navy)}.bo:hover{border-color:var(--navy)}
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(11,31,58,.95);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.15);transition:box-shadow .4s}
+header.sc{box-shadow:0 12px 30px -12px rgba(0,0,0,.5)}
+.hd{display:flex;align-items:center;justify-content:space-between;height:80px;transition:height .4s var(--ease)}
+header.sc .hd{height:68px}
+.logo{display:flex;flex-direction:column;line-height:1.1}
+.hd .logo{flex-direction:row;align-items:center;gap:12px}
+.hd .logo img{width:80px;height:52px;object-fit:contain;flex:0 0 auto}
+.hd .logo-copy{display:flex;flex-direction:column;line-height:1.1}
+.logo b{font:600 16px/22px 'Plus Jakarta Sans';color:#fff;letter-spacing:-.4px}
+.logo small{font:600 11px 'Instrument Sans';color:var(--gold);letter-spacing:.5px}
+nav{display:flex;gap:32px}
+nav a{position:relative;padding:4px 0 6px;font:600 14px 'Instrument Sans';letter-spacing:.25px;color:var(--ice);transition:color .3s}
+nav a:after{content:"";position:absolute;left:0;bottom:0;height:2px;width:100%;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .4s var(--ease)}
+nav a:hover,nav a.on{color:#fff}nav a:hover:after,nav a.on:after{transform:scaleX(1)}
+.hr{display:flex;gap:12px;align-items:center}
+.ph{display:flex;gap:8px;align-items:center;background:var(--navy2);border:1px solid rgba(255,255,255,.15);border-radius:99px;padding:9px 17px;font:600 12px 'Instrument Sans';letter-spacing:.5px;color:#fff;transition:border-color .3s,background .3s}
+.ph:hover{border-color:var(--gold)}.ph .ms{color:var(--gold);font-size:16px}
+.burger{display:none;background:none;border:0;color:#fff;cursor:pointer}
+/* hero */
+#home{background:var(--navy);padding:64px 0 97px;overflow:hidden;color:#fff}
+.bg{position:absolute;inset:0;background:url(images/bg1.png) center/cover,linear-gradient(135deg,#12315a,#0b1f3a);transform:scale(1.08);animation:zoom 20s ease-out forwards}
+@keyframes zoom{to{transform:scale(1)}}
+.bg:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,31,58,.95),rgba(11,31,58,.8) 50%,rgba(11,31,58,.65))}
+.bg:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0b1f3a,rgba(11,31,58,0) 50%,rgba(11,31,58,.5))}
+.hg{position:relative;display:grid;grid-template-columns:repeat(12,1fr);gap:32px}
+.hl{grid-column:1/10;display:flex;flex-direction:column;gap:40px}
+.top{display:grid;grid-template-columns:repeat(12,1fr);gap:32px;align-items:center}
+.hd1{grid-column:1/8}.cr{grid-column:8/13;display:flex;flex-direction:column;gap:16px}
+.tag{display:inline-flex;align-items:center;gap:10px;background:rgba(24,49,82,.9);border:1px solid rgba(184,146,42,.4);border-radius:4px;padding:7px 15px;font:600 12px 'Instrument Sans';letter-spacing:.6px;color:var(--gold);margin-bottom:20px}
+.tag i,.dot{width:6px;height:6px;border-radius:50%;background:var(--gold);animation:pulse 2s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 6px rgba(206,166,61,0);opacity:.6}0%{box-shadow:0 0 0 0 rgba(206,166,61,.6)}}
+h1{font-size:56px;line-height:64px;letter-spacing:-1.1px;font-weight:700}h1 em{font-style:normal;color:var(--gold)}
+.hd1 h1 .script{font-family:'Great Vibes',cursive;font-size:1.15em;font-weight:400;letter-spacing:0}
+.hd1 p{color:var(--ice);font-size:18px;line-height:28px;max-width:576px;margin:20px 0 28px}
+.gl{background:rgba(11,31,58,.85);border:1px solid rgba(255,255,255,.18);border-radius:8px;padding:21px;box-shadow:0 25px 50px -12px rgba(0,0,0,.4);backdrop-filter:blur(8px);transition:transform .5s var(--ease),border-color .4s}
+.gl:hover{transform:translateY(-6px);border-color:rgba(206,166,61,.55)}
+#home .gl,#home .dock{border-color:rgba(206,166,61,.38);box-shadow:0 25px 50px -12px rgba(0,0,0,.4),0 0 16px rgba(206,166,61,.16)}
+#home .mt,#home .sel,#home .ql a{border-color:rgba(206,166,61,.3);box-shadow:0 0 12px rgba(206,166,61,.12)}
+#home .gl:hover,#home .dock:hover,#home .mt:hover,#home .sel:hover,#home .ql a:hover{border-color:var(--gold);box-shadow:0 0 20px rgba(206,166,61,.35)}
+.lab{display:flex;justify-content:space-between;align-items:center;font:600 12px 'Instrument Sans';letter-spacing:.5px;color:var(--ice)}
+.lab .ms{color:var(--gold);font-size:16px}
+.gl h3{font-size:24px;line-height:32px;letter-spacing:-.2px;font-weight:600;margin:8px 0 10px}
+.bar{height:6px;border-radius:9px;background:var(--navy2);overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--gold);border-radius:9px;transition:width 1.8s var(--ease) .4s}
+.bot{display:grid;grid-template-columns:repeat(12,1fr);gap:24px}
+.ev{display:flex;flex-direction:column;gap:16px}.dv{grid-column:1/13;display:grid;grid-template-columns:minmax(180px,.75fr) 2fr;align-items:center;gap:24px}
+.bot .dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.project-status-card{grid-column:1/13;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.project-status{min-width:0;background:rgba(11,31,58,.85);border:1px solid rgba(206,166,61,.38);border-radius:8px;padding:21px;box-shadow:0 25px 50px -12px rgba(0,0,0,.4),0 0 16px rgba(206,166,61,.12);transition:transform .35s var(--ease),border-color .35s}
+.project-status:hover{transform:translateY(-5px);border-color:var(--gold)}
+.project-status-head{display:flex;justify-content:space-between;align-items:center;color:var(--ice);font:600 12px 'Instrument Sans';letter-spacing:.5px}
+.project-status-head span:first-child{display:flex;align-items:center;gap:8px}.project-status-head .ms{color:var(--gold);font-size:18px}
+.project-status h3{color:#fff;font-size:24px;line-height:32px;margin:10px 0 12px;letter-spacing:-.3px}
+.project-status-progress{height:7px;border-radius:99px;background:var(--navy2);overflow:hidden}
+.project-status-progress i{display:block;height:100%;width:var(--progress);border-radius:99px;background:var(--gold);transform-origin:left;animation:statusProgress 1.4s var(--ease) .2s both}
+.project-status.completed .project-status-progress i{background:#d5e3ff}
+@keyframes statusProgress{from{transform:scaleX(.08)}to{transform:scaleX(1)}}
+.chip{background:rgba(184,146,42,.2);border:1px solid rgba(184,146,42,.4);border-radius:4px;padding:5px 11px;font:600 12px 'Source Code Pro';color:var(--gold);height:fit-content}
+svg .ln{stroke-dasharray:600;stroke-dashoffset:600;transition:stroke-dashoffset 2.4s var(--ease) .5s}
+.in svg .ln{stroke-dashoffset:0}svg .ar{opacity:0;transition:opacity 1.5s 1.6s}.in svg .ar{opacity:1}
+.tl{display:flex;justify-content:space-between;border-top:1px solid rgba(255,255,255,.15);padding-top:13px;font:600 12px 'Instrument Sans';letter-spacing:.5px;color:var(--ice)}
+.dl{display:flex;flex-direction:column;gap:8px;font:600 12px 'Instrument Sans';letter-spacing:.5px;color:var(--ice)}
+.dl a{display:flex;justify-content:space-between;transition:transform .3s,color .3s}.dl a:hover{transform:translateX(5px);color:#fff}
+.dl span{display:flex;gap:8px;align-items:center}.dl b{width:8px;height:8px;border-radius:50%}.dl .mono{color:var(--gold)}
+.dock{grid-column:10/13;align-self:start;background:rgba(11,31,58,.9);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:21px;display:flex;flex-direction:column;gap:16px;box-shadow:0 25px 50px -12px rgba(0,0,0,.4);animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-8px)}}
+.sel{display:flex;justify-content:space-between;background:var(--navy2);border:1px solid rgba(255,255,255,.15);padding:9px 13px;font:600 14px 'Instrument Sans';color:#fff}
+.mt{display:flex;justify-content:space-between;align-items:center;background:var(--navy2);border:1px solid rgba(255,255,255,.1);border-radius:8px;padding:17px;transition:transform .35s var(--ease),border-color .3s}
+.mt:hover{transform:translateX(-5px);border-color:var(--gold)}
+.mt b{display:block;font:600 20px/28px 'Plus Jakarta Sans';color:#fff;letter-spacing:-.1px}.mt small{font:600 12px 'Instrument Sans';letter-spacing:.5px;color:var(--ice)}.mt small.g{color:var(--gold)}.mt .ms{color:var(--gold);font-size:24px}
+.ql{display:flex;flex-direction:column;gap:6px;padding-top:8px}
+.ql a{display:flex;gap:12px;align-items:center;padding:11px 13px;border:1px solid transparent;font:600 14px 'Instrument Sans';letter-spacing:.25px;color:var(--ice);transition:all .3s}
+.ql a .ms{font-size:16px;color:var(--gold)}.ql a:hover,.ql a.on{background:rgba(29,78,216,.3);border-color:rgba(29,78,216,.6);color:#fff}
+.go{width:48px;height:48px;margin:8px auto 0;border-radius:50%;background:var(--gold2);color:#00142f;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 15px -3px rgba(0,0,0,.2);transition:transform .35s var(--ease),background .3s}
+.go:hover{transform:scale(1.12) rotate(-45deg);background:var(--gold)}.go .ms{font-size:24px}
+/* about */
+#about{background:linear-gradient(rgba(255,255,255,.72),rgba(255,255,255,.72)),url(images/bg2.jpg) center/cover}
+.ab{display:grid;grid-template-columns:4fr 6fr;gap:48px;align-items:start}
+.pr{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pc{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff;box-shadow:0 4px 14px -6px rgba(11,31,58,.15);transition:transform .5s var(--ease),box-shadow .5s}
+.pc:hover{transform:translateY(-6px);box-shadow:0 24px 40px -16px rgba(11,31,58,.35)}
+.ph1{height:256px;position:relative;background:linear-gradient(160deg,#e8eefc,#cfd9f0);overflow:hidden}
+.ph1 i{position:absolute;inset:0;background-size:cover;background-position:center;transition:transform .9s var(--ease)}
+.pc:hover .ph1 i{transform:scale(1.07)}
+.pc.founder .ph1 i{transform:scale(1.05)}
+.pc.founder:hover .ph1 i{transform:scale(1.12)}
+.yr{position:absolute;left:12px;top:12px;z-index:1;background:var(--navy);color:var(--gold);font:600 12px 'Instrument Sans';letter-spacing:.5px;padding:8px 11px;border-radius:4px}
+.cap{background:var(--navy);color:#fff;padding:17px 16px}.cap b{display:block;font:600 16px 'Instrument Sans'}.cap small{font:600 12px 'Instrument Sans';letter-spacing:.5px;color:var(--gold)}
+.pr .ev{grid-column:1/3;background:var(--navy);color:#fff}
+.ab p{color:#44474e;margin-top:20px}
+.ms2{border-top:1px solid #dfe2eb;margin-top:32px;padding-top:17px}.ms2 h3{font-size:16px;font-weight:600}
+.mi{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:20px}
+.mi div{background:var(--tint);border:1px solid #d1dcf5;border-radius:8px;padding:21px;color:#44474e;transition:transform .4s var(--ease),box-shadow .4s}
+.mi div:hover{transform:translateY(-6px);box-shadow:0 18px 30px -14px rgba(29,78,216,.4)}
+.mi b{display:block;font:600 24px/32px 'Plus Jakarta Sans';color:var(--blue)}.mi hr{width:32px;height:2px;border:0;background:var(--gold2);margin:8px 0 10px}
+.mi .dk{background:var(--navy);color:#fff}.mi .dk b{color:var(--gold)}
+/* services */
+#services{background:var(--navy);color:#fff}
+.sv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:48px}
+.cd{background:#122a4a;border:1px solid rgba(255,255,255,.12);border-radius:8px;overflow:hidden;display:flex;flex-direction:column;transition:transform .5s var(--ease),box-shadow .5s,border-color .4s}
+.cd:hover{transform:translateY(-8px);box-shadow:0 30px 50px -20px rgba(0,0,0,.7);border-color:rgba(206,166,61,.5)}
+.cd:before{content:"";height:4px;background:linear-gradient(90deg,var(--gold),var(--blue),var(--gold))}
+.im{height:256px;position:relative;background:linear-gradient(160deg,#1a3c66,#0f2748);overflow:hidden}
+.im i{position:absolute;inset:0;background-size:cover;background-position:center;transition:transform 1s var(--ease)}.cd:hover .im i{transform:scale(1.08)}
+.im:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#122a4a,rgba(18,42,74,0) 70%)}
+.nm{position:absolute;right:16px;top:16px;z-index:1;background:var(--navy);border:1px solid rgba(255,255,255,.2);border-radius:4px;padding:6px 11px;font:500 14px 'Source Code Pro';color:var(--gold)}
+.bg2{position:absolute;left:24px;bottom:16px;z-index:1;display:flex;gap:8px;align-items:center;background:rgba(11,31,58,.9);border:1px solid rgba(184,146,42,.4);border-radius:4px;padding:6px 13px;font:600 12px 'Instrument Sans';letter-spacing:.5px;color:var(--gold)}.bg2 .ms{font-size:16px}
+.cb{padding:32px;flex:1}.cb h3{font-size:24px;line-height:32px;letter-spacing:-.4px;font-weight:600}.cb p{color:var(--ice);margin:16px 0 20px}
+.ul{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ul div{display:flex;gap:10px;align-items:center;background:rgba(11,31,58,.55);border:1px solid rgba(255,255,255,.1);border-radius:4px;padding:11px 13px;font-size:14px;color:var(--ice);transition:border-color .3s,transform .3s}
+.ul div:hover{border-color:var(--gold);transform:translateX(4px)}.ul .ms{font-size:16px;color:var(--gold)}.ul .w{grid-column:1/3}
+.cf{display:flex;justify-content:space-between;align-items:center;border-top:1px solid rgba(255,255,255,.12);padding:16px 32px;font:600 11px 'Instrument Sans';letter-spacing:.8px;text-transform:uppercase;color:var(--ice)}
+.cf a{display:flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.3px;text-transform:none;color:var(--gold)}
+.cf a span.ms{width:32px;height:32px;border-radius:50%;background:var(--navy2);display:flex;align-items:center;justify-content:center;font-size:16px;transition:transform .4s var(--ease),background .3s,color .3s}
+.cf a:hover span.ms{transform:translateX(5px);background:var(--gold);color:var(--navy)}
+/* why */
+#why{background:linear-gradient(rgba(255,255,255,.72),rgba(255,255,255,.72)),url(images/bg2.jpg) center/cover}
+.wh{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:48px}
+.wc{border:1px solid rgba(255,255,255,.14);border-radius:8px;padding:25px;background:var(--navy);color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:20px;transition:transform .5s var(--ease),box-shadow .5s,border-color .4s}
+.wc:hover{transform:translateY(-8px);box-shadow:0 26px 40px -18px rgba(11,31,58,.55);border-color:var(--gold)}
+.wt{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:16px}
+.ic{width:auto;height:auto;color:var(--ice);font:400 14px/20px 'Instrument Sans';text-transform:capitalize}
+.wt span{font:400 13px 'Source Code Pro';color:var(--gold);padding-top:10px}
+.wc h3{font-size:16px;line-height:24px;font-weight:600;margin-bottom:8px;color:#fff}.wc p{font-size:15px;line-height:24px;color:var(--ice)}
+.wf{display:flex;justify-content:flex-end;border-top:1px solid rgba(255,255,255,.16);padding-top:14px}.wf .ms{width:40px;height:40px;border-radius:50%;background:var(--navy2);color:var(--gold);display:flex;align-items:center;justify-content:center;font-size:22px;transition:background .4s,color .4s,transform .5s var(--ease)}.wc:hover .wf .ms{background:var(--gold);color:var(--navy);transform:scale(1.1) rotate(8deg)}
+/* vision */
+#vision{background:var(--navy);color:#fff;padding:97px 0 96px;overflow:hidden}
+.mq{border-block:1px solid rgba(255,255,255,.12);background:rgba(24,49,82,.35);overflow:hidden;padding:15px 0;margin-bottom:48px}
+.mq div{display:flex;gap:32px;width:max-content;animation:mq 40s linear infinite}.mq:hover div{animation-play-state:paused}
+.mq span{display:flex;align-items:center;gap:8px;font:600 12px 'Instrument Sans';letter-spacing:.8px;color:var(--ice);white-space:nowrap}
+.mq span:before{content:"";width:6px;height:6px;border-radius:50%;background:var(--blue)}.mq span:nth-child(odd){color:var(--gold)}.mq span:nth-child(odd):before{background:var(--gold)}
+@keyframes mq{to{transform:translateX(-50%)}}
+.vm{display:grid;grid-template-columns:5fr 7fr;gap:24px}
+.vp{position:relative;overflow:hidden;background:#12294a;border:1px solid rgba(255,255,255,.15);border-radius:8px;padding:41px;display:flex;flex-direction:column;justify-content:space-between;gap:40px}
+.orb{position:absolute;right:-30px;top:-63px;width:224px;height:224px;border:1px dashed rgba(255,255,255,.2);border-radius:50%;animation:spin 30s linear infinite}
+.orb:after{content:"";position:absolute;inset:40px;border:1px solid rgba(255,255,255,.2);border-radius:50%}
+@keyframes spin{to{transform:rotate(360deg)}}
+.vp h2,.mp h2{font-size:36px;line-height:44px;margin:20px 0}
+.hz{position:relative;display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(255,255,255,.2);background:var(--navy);border-radius:99px;padding:5px 11px;font:500 13px 'Source Code Pro';color:var(--gold)}
+.hz i{width:8px;height:8px;border-radius:50%;background:var(--gold);animation:pulse 2s infinite}
+.top2{display:flex;justify-content:space-between;align-items:center;position:relative}
+.top2 span.t{display:flex;gap:8px;align-items:center;font:600 12px 'Instrument Sans';letter-spacing:.6px;color:var(--gold);text-transform:uppercase}
+.vp .big{font-size:20px;line-height:28px;color:#fff;margin-bottom:20px}.vp .sm{color:var(--ice);opacity:.85}
+.gb{height:6px;border-radius:9px;background:linear-gradient(90deg,var(--blue),var(--gold));margin:12px 0;transform-origin:left;transform:scaleX(0);transition:transform 1.8s var(--ease) .3s}.in .gb{transform:none}
+.gt{display:flex;justify-content:space-between;font:600 12px 'Instrument Sans';letter-spacing:.4px;color:var(--ice);border-top:1px solid rgba(255,255,255,.15);padding-top:20px}.gt .g{color:var(--gold)}
+.mp{background:#fff;color:var(--navy);border-radius:8px;padding:41px;box-shadow:0 25px 50px -12px rgba(0,0,0,.45)}
+.mp .eye{color:var(--blue)}.mp .top2{color:var(--blue)}
+.pl{background:var(--tint);border:1px solid #d1dcf5;border-radius:99px;padding:5px 13px;font:500 13px 'Source Code Pro';color:#44474e}
+.pg{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pb{display:flex;gap:12px;text-align:left;font:400 15px/24px 'Instrument Sans';background:var(--tint);border:1px solid #d1dcf5;border-radius:2px;padding:17px;color:var(--navy);cursor:pointer;transition:transform .35s var(--ease),background .35s,color .35s,box-shadow .35s}
+.pb:hover{transform:translateY(-4px);box-shadow:0 14px 24px -12px rgba(29,78,216,.4)}
+.pb i{font:500 12px 'Source Code Pro';font-style:normal;background:#d7e2fb;color:var(--blue);border-radius:4px;height:28px;min-width:28px;display:flex;align-items:center;justify-content:center;transition:all .35s}
+.pb.on{background:var(--navy);color:#fff}.pb.on i{background:rgba(255,255,255,.12);color:var(--gold)}
+.fo{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #dfe2eb;margin-top:24px;padding-top:20px;font:600 13px 'Instrument Sans'}
+.fo span{display:flex;gap:10px;align-items:center}.fo i{width:10px;height:10px;border-radius:50%;background:var(--blue);animation:pulse 2s infinite}.fo em{font:500 13px 'Source Code Pro';font-style:normal;color:#6b4f00}
+/* commitment */
+#commit{background:var(--navy);color:#fff;text-align:center;padding:112px 0;overflow:hidden}
+#commit .bg{background:url(img/commitment.jpg) center/cover,linear-gradient(135deg,#12315a,#0b1f3a);animation:none;transform:none;opacity:.5}
+#commit .bg:before{background:rgba(11,31,58,.8)}#commit .bg:after{display:none}
+.cm{position:relative;max-width:896px;margin:auto}.cm hr{width:56px;height:4px;border:0;background:var(--gold2);margin:0 auto 24px;transform:scaleX(0);transition:transform 1s var(--ease)}.in hr{transform:none}
+.cm h2{font-size:40px;line-height:52px;margin:0 0 24px}.cm p{color:var(--ice);font-size:17px;line-height:28px;max-width:780px;margin:auto}
+/* associate + iso */
+.as{display:grid;grid-template-columns:1fr 1fr;background:var(--tint);border:1px solid #d1dcf5;border-radius:8px;overflow:hidden}
+.as .ph1{height:100%;min-height:380px;background:linear-gradient(160deg,#dfe8fb,#c3d1f0)}.as .cb2{padding:40px}
+.as .eye{color:#6b4f00}.as h2{font-size:36px;line-height:44px;margin:12px 0 16px}.as h3{font-size:20px;color:var(--blue);font-weight:600;margin-bottom:16px}.as p{color:#44474e;margin-bottom:24px}
+.as .row{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.as .bo{padding:9px 15px;border-radius:4px;font-size:13px}.lk{display:flex;gap:6px;align-items:center;font:600 14px 'Instrument Sans';color:var(--blue)}.lk .ms{font-size:16px;transition:transform .3s}.lk:hover .ms{transform:translateX(5px)}
+.iso{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:64px;align-items:center}
+.iso h2{font-size:36px;line-height:44px}.iso>div>p{color:#44474e;margin:16px 0 24px}
+.fc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:24px}
+.fc div{background:var(--tint);border:1px solid #d1dcf5;border-radius:4px;padding:17px;transition:transform .4s var(--ease)}.fc div:hover{transform:translateY(-4px)}
+.fc small{display:block;font-size:12px;color:#44474e}.fc b{font:500 13px 'Source Code Pro'}
+.ct{border:2px solid var(--line);border-radius:8px;padding:33px;transition:transform .6s var(--ease),box-shadow .6s}.ct:hover{transform:rotate(-1deg) translateY(-6px);box-shadow:0 30px 50px -20px rgba(11,31,58,.4)}
+.ci{background:#f7f9ff;border:1px solid #d9c27a;padding:24px;display:flex;flex-direction:column;gap:20px}
+.ci .t{display:flex;justify-content:space-between;border-bottom:1px solid #dfe2eb;padding-bottom:16px}.ci .t small,.ci .f small{font:600 11px 'Instrument Sans';letter-spacing:.6px;color:#6b4f00;display:block}
+.ci .t h3{font-size:24px;font-weight:500}.ci .t .ms{font-size:44px;color:var(--gold2);font-variation-settings:'FILL' 1;animation:spin 14s linear infinite}
+.ci .m small{font-size:12px;color:#44474e}.ci .m b{display:block;font:600 20px 'Plus Jakarta Sans'}.ci .m span{color:#44474e}
+.ci .f{display:flex;gap:12px;justify-content:space-between;border-top:1px solid #dfe2eb;padding-top:16px;font:500 13px 'Source Code Pro'}.ci .f small{font:400 12px 'Instrument Sans';color:#44474e}
+/* contact */
+#contact{background:var(--tint)}
+.cn{display:grid;grid-template-columns:4fr 7fr;gap:48px;align-items:start}
+.cn .lead{margin:16px 0 24px}.cb3{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:24px}
+.cc{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:4px;padding:21px;margin-top:16px;transition:transform .4s var(--ease),box-shadow .4s,border-color .3s}
+.cc:hover{transform:translateX(8px);border-color:var(--blue);box-shadow:0 14px 26px -16px rgba(29,78,216,.5)}
+.cc .ms{color:var(--blue);font-size:24px}.cc small{display:block;font-size:12px;font-weight:600;color:#44474e;letter-spacing:.3px}.cc b{font:600 16px 'Instrument Sans'}
+.fm{background:#fff;border:1px solid var(--line);border-radius:8px;padding:41px}
+.fm h3{font-size:24px;font-weight:600}.fm>p{color:#44474e;margin:8px 0 24px}
+form{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+label{font:600 12px 'Instrument Sans';letter-spacing:.3px}label sup{color:#c0262d}.fw{grid-column:1/3}
+.in2{position:relative;margin-top:6px}.in2 .ms{position:absolute;left:14px;top:13px;font-size:16px;color:#6b6f78;pointer-events:none}
+input,select,textarea{width:100%;font:400 14px 'Instrument Sans';color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:2px;padding:13px 15px;outline:0;transition:border-color .3s,box-shadow .3s}
+.in2 input{padding-left:41px}textarea{min-height:118px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--blue);box-shadow:0 0 0 4px rgba(29,78,216,.14)}
+.er input,.er select,.er textarea{border-color:#c0262d;animation:sh .4s}@keyframes sh{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.ok{display:none;grid-column:1/3;background:#e6f6ec;border:1px solid #9fd5b1;color:#155b2e;padding:12px 16px;border-radius:4px;font-size:14px}.ok.sh2{display:block;animation:fi .6s}@keyframes fi{from{opacity:0;transform:translateY(8px)}}
+/* footer */
+footer{background:var(--navy);color:var(--ice);padding:64px 0 0}
+.ft{display:grid;grid-template-columns:1.4fr .8fr 1fr 1fr;gap:40px;padding-bottom:48px;border-bottom:1px solid rgba(255,255,255,.15)}
+footer h3{font-size:16px;color:#fff;margin-bottom:12px}footer .logo b{font-size:20px}
+footer li{list-style:none;margin-bottom:8px}footer li a{font-size:15px;opacity:.85;transition:color .3s,padding .3s,opacity .3s}footer li a:hover{color:var(--gold);padding-left:6px;opacity:1}
+footer .ci2{display:flex;gap:8px}footer .ci2 .ms{font-size:16px;color:var(--gold);margin-top:5px}
+.fb{display:flex;justify-content:space-between;padding:32px 0;font-size:13px;opacity:.8;flex-wrap:wrap;gap:8px}
+.top3{position:fixed;left:24px;bottom:24px;z-index:40;width:48px;height:48px;border-radius:50%;background:var(--gold2);color:var(--navy);border:0;cursor:pointer;opacity:0;transform:translateY(20px);pointer-events:none;transition:all .4s var(--ease)}
+.top3.v{opacity:1;transform:none;pointer-events:auto}.top3:hover{background:var(--gold)}
+.fl{position:fixed;right:24px;bottom:24px;z-index:45;display:flex;flex-direction:column;gap:12px;align-items:center}
+.fl a{position:relative;width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;box-shadow:0 10px 24px -6px rgba(0,0,0,.45);transition:transform .35s var(--ease),box-shadow .35s;animation:pop .7s var(--ease) both}
+.fl a:nth-child(2){animation-delay:.1s}.fl a:nth-child(3){animation-delay:.2s}
+@keyframes pop{from{opacity:0;transform:scale(.4) translateY(20px)}}
+.fl a:hover{transform:scale(1.12) translateY(-3px);box-shadow:0 16px 30px -8px rgba(0,0,0,.55)}
+.fl .wa{background:#25d366}.fl .wa:after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:ring 2.2s infinite}
+@keyframes ring{to{transform:scale(1.6);opacity:0}}
+.fl .em{background:var(--blue)}.fl .cl{background:var(--navy);border:1px solid rgba(255,255,255,.25)}
+.fl .ms{font-size:26px}.fl svg{width:30px;height:30px;fill:#fff}
+.fl a span.tt{position:absolute;right:66px;background:var(--navy);color:#fff;font:600 12px 'Instrument Sans';padding:6px 12px;border-radius:4px;white-space:nowrap;opacity:0;transform:translateX(8px);pointer-events:none;transition:all .3s var(--ease)}
+.fl a:hover span.tt{opacity:1;transform:none}
+@media(max-width:640px){.fl{right:14px;bottom:14px}.fl a{width:48px;height:48px}.fl a span.tt{display:none}}
+
+@media(max-width:1100px){.hl,.dock{grid-column:1/13}.dock{animation:none}.top{grid-template-columns:1fr}.hd1,.cr{grid-column:1}.wh{grid-template-columns:1fr 1fr}.ft{grid-template-columns:1fr 1fr}.ab,.vm,.cn,.iso,.as,.sv{grid-template-columns:1fr}.as .ph1{min-height:260px}}
+@media(max-width:900px){nav{position:absolute;top:100%;left:0;right:0;background:var(--navy);flex-direction:column;gap:0;padding:8px 32px 20px;border-bottom:1px solid rgba(255,255,255,.15);transform:translateY(-12px);opacity:0;pointer-events:none;transition:all .35s var(--ease)}nav.o{transform:none;opacity:1;pointer-events:auto}nav a{padding:12px 0}.burger{display:block}.ph{display:none}}
+@media(max-width:640px){.wrap{padding:0 20px}h1{font-size:40px;line-height:46px}h2{font-size:32px;line-height:40px}.bot,.ev,.dv{grid-column:1/13}.bot{grid-template-columns:1fr}.ev,.dv{grid-column:1}.bot .dv{grid-template-columns:1fr}.bot .dl{grid-template-columns:1fr}.project-status-card{grid-column:1;grid-template-columns:1fr;min-width:0}.project-status{min-width:0;width:100%;padding:18px}.project-status h3{font-size:22px;line-height:28px}.ab>div:last-child{order:-1}.pr .ev{grid-column:1}.wh,.pg,.ul,form,.mi,.fc,.pr{grid-template-columns:1fr}.ul .w,.fw,.ok{grid-column:1}.ft{grid-template-columns:1fr}.pad{padding:64px 0}.hr .b1{display:none}.tl{font-size:10px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition-duration:.01ms!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header id="hdr"><div class="wrap hd">
+ <a href="#home" class="logo"><img src="images/logo.png" alt="" width="80" height="52"><span class="logo-copy"><b>Sovee Enterprises</b><small>EST. 1998 • ISO 9001:2015</small></span></a>
+ <nav id="nav"><a href="#home" class="on">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#why">Why Choose Us</a><a href="#contact">Contact</a></nav>
+ <div class="hr"><a class="ph" href="tel:+917550057799"><span class="ms">call</span>+91 7550057799</a><a class="btn b1" href="#contact">Get in Touch</a><button class="burger" id="bg" aria-label="Menu"><span class="ms" style="font-size:28px">menu</span></button></div>
+</div></header>
+
+<main>
+<section id="home"><div class="bg"></div>
+ <div class="wrap hg">
+  <div class="hl">
+   <div class="top">
+    <div class="hd1">
+     <span class="tag rv"><i></i>ESTABLISHED 1998 • TAMIL NADU, INDIA</span>
+     <h1 class="rv" style="--d:.1s">Building Infrastructure. <em>Delivering <span class="script">Excellence.</span></em></h1>
+     <p class="rv" style="--d:.2s">Since 1998, Sovee Enterprises has been delivering dependable infrastructure, industrial solutions and essential project support through quality-driven services and trusted partnerships.</p>
+     <div style="display:flex;gap:12px;flex-wrap:wrap" class="rv" style="--d:.3s"><a class="btn b1" href="#services">Explore Our Services <span class="ms">arrow_forward</span></a><a class="btn b2" href="#contact">Contact Our Team</a></div>
+    </div>
+    <div class="cr">
+     <div class="gl rv" style="--d:.25s"><div class="lab"><span style="display:flex;gap:6px;align-items:center"><span class="ms">workspace_premium</span>Track Record</span><span class="ms">north_east</span></div><h3><span data-count="27">27</span>+ Years of Excellence</h3><div class="bar" data-w="80%"><i></i></div></div>
+     <div class="gl rv" style="--d:.4s"><div class="lab">Quality Management System<span class="ms">verified</span></div><h3 style="font-size:20px;line-height:28px;margin:6px 0">ISO 9001:2015 Certified</h3><span class="mono" style="color:var(--gold);font-size:14px">ECI/2503/1446</span></div>
+    </div>
+   </div>
+   <div class="bot">
+    <div class="project-status-card rv" style="--d:.1s">
+     <div class="project-status ongoing"><div class="project-status-head"><span><span class="ms">autorenew</span>Project Status</span><span class="ms">north_east</span></div><h3>Ongoing Projects</h3><div class="project-status-progress" aria-label="Ongoing project activity"><i style="--progress:68%"></i></div></div>
+     <div class="project-status completed"><div class="project-status-head"><span><span class="ms">task_alt</span>Project Status</span><span class="ms">north_east</span></div><h3>Completed Projects</h3><div class="project-status-progress" aria-label="Completed project progress"><i style="--progress:82%"></i></div></div>
+    </div>
+    <div class="gl dv rv" style="--d:.15s"><div style="display:flex;justify-content:space-between"><div><div class="lab">Single-Window Provider</div><h3 style="font-size:20px;line-height:28px;margin:2px 0 0">3 Divisions + RMC</h3></div><a href="#services" class="ms" style="color:var(--gold)">north_east</a></div>
+     <div class="dl"><a href="#services"><span><b style="background:var(--gold)"></b>Construction &amp; NH Works</span><i class="mono" style="font-style:normal">01</i></a><a href="#services"><span><b style="background:var(--blue)"></b>Construction Materials</span><i class="mono" style="font-style:normal">02</i></a><a href="#services"><span><b style="background:#c4c6cf"></b>Manpower &amp; KHM ReadyMix</span><i class="mono" style="font-style:normal">03</i></a></div></div>
+   </div>
+  </div>
+  <aside class="dock rv" style="--d:.3s">
+   <div class="sel">Enterprise Overview<span class="ms" style="color:var(--gold);font-size:16px">expand_more</span></div>
+   <div class="mt"><div><b><span data-count="27">27</span>+ Yrs</b><small class="g">Established 1998</small></div><span class="ms">bar_chart</span></div>
+   <div class="mt"><div><b>ISO 9001:2015</b><small>Quality Certified</small></div><span class="ms">verified</span></div>
+   <div class="mt"><div><b>3 Divisions</b><small>+ KHM ReadyMix</small></div><span class="ms">hub</span></div>
+   <div class="ql"><a href="#about"><span class="ms">history</span>About &amp; Leadership</a><a href="#services" class="on"><span class="ms">engineering</span>Core Services</a><a href="#why"><span class="ms">shield</span>Why Choose Us</a><a href="#contact"><span class="ms">mail</span>Contact Us</a></div>
+   <a href="#contact" class="go" aria-label="Contact"><span class="ms">arrow_forward</span></a>
+  </aside>
+ </div>
+</section>
+
+<section id="about" class="pad"><div class="wrap ab">
+ <div class="pr">
+  <div class="pc founder rv"><div class="ph1"><span class="yr">EST. 1998</span><i style="background-image:url(images/Founder.png)"></i></div><div class="cap"><b>N. Somasundaram</b><small>Founder</small></div></div>
+  <div class="pc rv" style="--d:.15s"><div class="ph1"><span class="yr">SINCE 2018</span><i style="background-image:url(images/MD.png)"></i></div><div class="cap"><b>Dinesh Kumar S</b><small>Managing Director</small></div></div>
+  <div class="gl ev rv" style="--d:.25s"><div style="display:flex;justify-content:space-between"><div><div class="lab" style="justify-content:flex-start">Enterprise Evolution</div><h3 style="margin:2px 0 0;white-space:nowrap">1998 — 2018 — Present</h3></div><span class="chip">27+ YRS</span></div>
+   <svg viewBox="0 0 467 80" width="100%" height="80" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="fg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cea63d" stop-opacity=".35"/><stop offset="1" stop-color="#cea63d" stop-opacity="0"/></linearGradient></defs><path class="ar" d="M47 70C95 66 135 55 180 46S250 38 300 28 380 15 420 9V80H47Z" fill="url(#fg)"/><path class="ln" d="M47 70C95 66 135 55 180 46S250 38 300 28 380 15 420 9" fill="none" stroke="#cea63d" stroke-width="2"/><circle cx="180" cy="46" r="4" fill="#fff"/><circle cx="300" cy="28" r="4" fill="#1d4ed8"/><circle cx="420" cy="9" r="5" fill="#cea63d"/></svg>
+   <div class="tl"><span>1998: Foundation</span><span>2018: Partnership</span><span style="color:var(--gold)">Present: Multidisciplinary</span></div></div>
+ </div>
+ <div>
+  <div class="eye rv">About Us — Our Story</div>
+  <h2 class="rv" style="--d:.1s">Decades of Engineering Discipline and Strategic Growth</h2>
+  <p class="rv" style="margin-top:32px">Sovee Enterprises stands as a trusted, multidisciplinary enterprise with over 27 years of operational excellence. Established in 1998 under the visionary leadership of founder N. Somasundaram, the company initially focused on construction, National Highway projects, and government infrastructure development.</p>
+  <p class="rv">In 2018, the organisation evolved into a strategic partnership, combining the experience of its founder with the modern management excellence of Managing Director Dinesh Kumar S.</p>
+  <p class="rv">Today, Sovee Enterprises operates as a diversified, ISO-certified enterprise delivering construction solutions, manpower supply, and construction materials. Ready-mix concrete solutions are also offered through its associate company, KHM ReadyMix and Developers.</p>
+  <div class="ms2 rv"><h3>Enterprise Milestones</h3><div class="mi"><div><b>1998</b><hr>Foundation of the enterprise.</div><div><b>2018</b><hr>Strategic partnership and formation of Sovee Enterprises.</div><div class="dk"><b>Present</b><hr>Diversified infrastructure and industrial solutions.</div></div></div>
+ </div>
+</div></section>
+
+<section id="services" class="pad"><div class="wrap">
+ <div style="display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap">
+  <div class="rv"><div class="eye g" style="font-size:11px">Our Core Services</div><h2 style="max-width:540px">Integrated Capabilities Built for Complex Projects</h2></div>
+  <p class="rv" style="max-width:420px;color:var(--ice);font-size:15px">Three specialized divisions operating under unified ISO 9001:2015 quality management standards.</p>
+ </div>
+ <div class="sv" id="svc"></div>
+</div></section>
+
+<section id="why" class="pad"><div class="wrap">
+ <div style="display:grid;grid-template-columns:1fr 1.4fr;gap:40px;align-items:end" class="wy">
+  <div class="rv"><div class="eye b">Why Choose Sovee Enterprises</div><h2>Built on Accountability, Proven at Scale</h2></div>
+ </div>
+ <div class="wh" id="whg"></div>
+</div></section>
+
+<section id="vision"><div class="mq"><div id="mq"></div></div>
+ <div class="wrap vm">
+  <div class="vp rv"><div class="orb"></div>
+   <div style="position:relative"><div class="top2"><span class="t"><span class="ms">visibility</span>Strategic Direction</span><span class="hz"><i></i>HORIZON</span></div>
+    <h2>Our Vision</h2><p class="big">To become a trusted, end-to-end infrastructure and industrial support partner, setting industry benchmarks in quality, sustainability and service excellence.</p><p class="sm">We aspire to expand our capabilities across materials, manpower and concrete services, strengthening the foundation of every project we serve.</p></div>
+   <div class="rv"><div class="gt" style="border:0;padding:0;color:#fff"><span>1998 Foundation</span><span>2018 Partnership</span><span class="g">Future Expansion</span></div><div class="gb"></div><div class="gt" style="border:0;padding:0"><span class="g">Since 1998</span><span class="mono">Tamil Nadu, India</span></div></div>
+  </div>
+  <div class="mp rv" style="--d:.15s"><div class="top2"><span class="t" style="display:flex;gap:8px;align-items:center;font:600 12px 'Instrument Sans';letter-spacing:.6px;text-transform:uppercase"><span class="ms">flag</span>Operational Mandate</span><span class="pl">5 Active Pillars</span></div>
+   <h2>Our Mission</h2><div class="pg" id="pg"></div>
+   <div class="fo"><span><i></i><b id="fx" style="font-size:13px">Active Focus 01: Global-standard civil &amp; highway execution.</b></span><em>Click any pillar</em></div></div>
+ </div>
+</section>
+
+<section id="commit"><div class="bg"></div><div class="wrap cm rv"><hr><h2>Committed to Quality.<br>Driven by Integrity.</h2><p>At Sovee Enterprises, we are committed to quality, integrity, and continuous improvement. Our goal is to support clients with seamless project execution, premium materials, and dependable manpower—building partnerships that last.</p></div></section>
+
+<section class="pad"><div class="wrap">
+ <div class="as rv"><div class="ph1" style="background:url(images/assoc_comp.png) center/cover,linear-gradient(160deg,#dfe8fb,#c3d1f0)"></div><div class="cb2"><div class="eye">Associate Company</div><h2>KHM ReadyMix and Developers</h2><h3>Premium Ready-Mix Concrete Solutions</h3><p>Extending Sovee Enterprises' single-window infrastructure ecosystem with batch-controlled ready-mix concrete production and development support, led by Managing Director Dinesh Kumar S.</p><div class="row"><span class="btn bo" style="padding:9px 15px;font-size:13px"><span class="ms">person</span>Led by Dinesh Kumar S</span><span class="btn bo" style="padding:9px 15px;font-size:13px"><span class="ms">location_on</span>Kanchipuram, Tamil Nadu</span><a href="#contact" class="lk">Request RMC Supply <span class="ms">arrow_forward</span></a></div></div></div>
+ <div class="iso">
+  <div class="rv"><div class="eye b">Quality Assurance</div><h2>ISO 9001:2015 Certified Quality Management</h2><p>Every infrastructure contract, material consignment and staffing deployment is governed by documented ISO 9001:2015 quality management procedures.</p>
+   <div class="fc"><div><small>Certificate Number</small><b>ECI/2503/1446</b></div><div><small>Issue Date</small><b>31 March 2025</b></div><div><small>Expiry Date</small><b>30 March 2028</b></div></div>
+   <a href="#" class="btn bo"><span class="ms">visibility</span>View Certificate</a></div>
+  <div class="ct rv" style="--d:.15s"><div class="ci"><div class="t"><div><small>CERTIFICATE OF REGISTRATION</small><h3>ISO 9001:2015</h3></div><span class="ms">verified</span></div><div class="m"><small>Awarded To</small><b>Sovee Enterprises</b><span>Avadi, Chennai, Tamil Nadu, India</span></div><div class="f"><div><small>Certificate Number</small>ECI/2503/1446</div><div><small>Issued</small>31 Mar 2025</div><div><small>Valid Until</small>30 Mar 2028</div></div></div></div>
+ </div>
+</div></section>
+
+<section id="contact" class="pad"><div class="wrap cn">
+ <div><div class="eye b rv">Contact &amp; Business Enquiries</div><h2 class="rv">Let's Build Something Exceptional Together</h2><p class="lead rv">Connect with our team to discuss your infrastructure, industrial supply, and project requirements.</p>
+  <div class="cb3 rv"><a class="btn bd" href="tel:+917550057799"><span class="ms">call</span>Call +91 7550057799</a><a class="btn bo" href="mailto:info.soveeenterprises@gmail.com?subject=Business%20Enquiry%20-%20Sovee%20Enterprises&body=Hello%20Sovee%20Enterprises%2C%0A%0A"><span class="ms">mail</span>Email Enquiry</a></div>
+  <a class="cc rv" href="tel:+917550057799"><span class="ms">call</span><div><small>Phone</small><b>+91 7550057799</b></div></a>
+  <a class="cc rv" href="mailto:info.soveeenterprises@gmail.com"><span class="ms">mail</span><div><small>Email</small><b>info.soveeenterprises@gmail.com</b></div></a>
+  <div class="cc rv"><span class="ms">location_on</span><div><small>Location</small><b>Avadi, Chennai, Tamil Nadu, India.</b></div></div></div>
+ <div class="fm rv" style="--d:.15s"><h3>Submit a Project Enquiry</h3><p>Share your project scope and required division. Our team responds promptly to commercial and government enquiries.</p>
+  <form id="f" novalidate>
+   <div><label>Name <sup>*</sup><div class="in2"><input name="n" placeholder="Your full name" required></div></label></div>
+   <div><label>Company <sup>*</sup><div class="in2"><input name="c" placeholder="Organisation or department" required></div></label></div>
+   <div><label>Email <sup>*</sup><div class="in2"><span class="ms">mail</span><input name="e" type="email" placeholder="you@company.com" required></div></label></div>
+   <div><label>Phone <sup>*</sup><div class="in2"><span class="ms">call</span><input name="p" type="tel" placeholder="+91 98XXXXXXXX" required></div></label></div>
+   <div class="fw"><label>Service Required <sup>*</sup><div class="in2"><select name="s" required><option value="">Select a service division</option><option>Construction &amp; Infrastructure Works</option><option>Construction Materials Supply</option><option>Manpower Supply</option><option>KHM ReadyMix (RMC)</option></select></div></label></div>
+   <div class="fw"><label>Message <sup>*</sup><div class="in2"><textarea name="m" placeholder="Outline project location, timeline, material volumes, or staffing requirements..." required></textarea></div></label></div>
+   <div class="fw"><button class="btn bd" type="submit">Send Business Enquiry <span class="ms">send</span></button></div>
+   <div class="ok" id="ok">Thanks! Your email draft is opening with the enquiry ready to send. If nothing opens, email us at <a href="mailto:info.soveeenterprises@gmail.com" style="text-decoration:underline">info.soveeenterprises@gmail.com</a>.</div>
+  </form></div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><div class="ft">
+ <div><a href="#home" class="logo" style="margin-bottom:16px"><b>Sovee Enterprises</b><small>EST. 1998 • ISO 9001:2015</small></a><p style="font-size:15px;line-height:24px;max-width:360px">Multidisciplinary infrastructure, construction materials, and industrial manpower enterprise established in 1998.</p><p style="font-size:14px;margin-top:20px">GSTIN: 33ADQFS4139P1ZC<br>ISO 9001:2015 Certified (ECI/2503/1446)</p></div>
+ <div><h3>Quick Navigation</h3><ul><li><a href="#home">Home</a></li><li><a href="#about">About Us</a></li><li><a href="#services">Core Services</a></li><li><a href="#why">Why Choose Us</a></li><li><a href="#contact">Contact</a></li></ul></div>
+ <div><h3>Core Services</h3><ul><li><a href="#services">Construction &amp; Infrastructure Works</a></li><li><a href="#services">Construction Materials Supply</a></li><li><a href="#services">Manpower Supply</a></li><li><a href="#about">Associate: KHM ReadyMix and Developers</a></li></ul></div>
+ <div><h3>Contact Details</h3><ul><li class="ci2"><span class="ms">call</span><a href="tel:+917550057799">+91 7550057799</a></li><li class="ci2"><span class="ms">mail</span><a href="mailto:info.soveeenterprises@gmail.com" style="word-break:break-all">info.soveeenterprises@gmail.com</a></li><li class="ci2"><span class="ms">location_on</span><span style="font-size:15px">Avadi, Chennai, Tamil Nadu, India.</span></li></ul></div>
+</div><div class="fb"><span>© <span id="yr"></span> Sovee Enterprises. All rights reserved.</span><span>Avadi, Chennai, Tamil Nadu, India</span></div></div></footer>
+<div class="fl" aria-label="Quick contact">
+ <a class="wa" href="https://wa.me/917550057799?text=Hello%20Sovee%20Enterprises%2C%20I%20would%20like%20to%20discuss%20a%20project%20enquiry." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span class="tt">Chat on WhatsApp</span></a>
+ <a class="em" href="mailto:info.soveeenterprises@gmail.com?subject=Business%20Enquiry%20-%20Sovee%20Enterprises" aria-label="Send an email"><span class="ms">mail</span><span class="tt">Email us</span></a>
+ <a class="cl" href="tel:+917550057799" aria-label="Call us"><span class="ms">call</span><span class="tt">Call +91 7550057799</span></a>
+</div>
+<button class="top3" id="top" aria-label="Back to top"><span class="ms">arrow_upward</span></button>
+
+<script>
+const S=[["Construction & Infrastructure Works","Large-scale civil engineering, highway corridors, and institutional structures delivered with strict schedule and safety compliance.","DIVISION 01 · FLAGSHIP","engineering","CIVIL & NH EXECUTION",["National Highway (NH) Projects","Government Building Construction","Civil & Structural Works","Renovation & Maintenance","Industrial & Institutional Projects"],"images/const_and_infra.webp"],
+["Construction Materials Supply","Reliable bulk sourcing and site-ready delivery of quality-verified raw materials for commercial and infrastructure builds.","DIVISION 02","inventory_2","BULK SITE LOGISTICS",["M-Sand and P-Sand","Blue Metal & Aggregates","Cement & Steel","Bricks, Blocks & Raw Materials","Bulk Delivery for Commercial Projects"],"images/building-materials.jpeg"],
+["Manpower Supply","Safety-trained technical and operational personnel deployed to match project schedules across civil, mechanical, and factory operations.","DIVISION 03","groups","SAFETY-CERTIFIED TEAMS",["Skilled & Semi-Skilled Workforce","Civil, Mechanical & Electrical","Industrial & Factory Support","Contract & Project Staffing"],"images/manpower.webp"]];
+document.getElementById('svc').innerHTML=S.map((s,i)=>`<article class="cd rv" style="--d:${(i%2)*.15}s"><div class="im"><i style="background-image:url(${s[6]})"></i><span class="nm">0${i+1}</span><span class="bg2"><span class="ms">${s[3]}</span>${s[2]}</span></div><div class="cb"><h3>${s[0].replace('&','&amp;')}</h3><p>${s[1]}</p><div class="ul">${s[5].map((t,j)=>`<div class="${j==s[5].length-1&&s[5].length%2?'w':''}"><span class="ms">check_circle</span>${t.replace(/&/g,'&amp;')}</div>`).join('')}</div></div><div class="cf">${s[4].replace('&','&amp;')}<a href="#contact">Explore Scope <span class="ms">arrow_forward</span></a></div></article>`).join('');
+const W=[["history","27+ Years of Trust","A legacy built on reliability, quality workmanship and long-term client relationships.","workspace_premium"],["verified","ISO 9001:2015 Certified","Quality management systems supporting consistency across services.","fact_check"],["hub","Single-Window Provider","Construction, manpower, materials and RMC solutions.","domain"],["account_balance","Strong Leadership","Founded by N. Somasundaram and strengthened by the modern management of Dinesh Kumar S.","diversity_3"],["assignment_turned_in","Government & NH Track Record","Experience handling time-bound, large-scale infrastructure works.","foundation"],["engineering","Dedicated Workforce","Teams committed to safety, quality and professional standards.","health_and_safety"],["local_shipping","Reliable Delivery","Timely supply with transparent and competitive pricing.","schedule"],["tune","Custom Solutions","Tailored service strategies for specific project requirements.","handyman"]];
+document.getElementById('whg').innerHTML=W.map((w,i)=>`<div class="wc rv" style="--d:${(i%4)*.1}s"><div><div class="wt"><div class="ic">${w[0].replace(/_/g,' ')}</div><span>0${i+1}</span></div><h3>${w[1].replace('&','&amp;')}</h3><p>${w[2]}</p></div><div class="wf"><span class="ms">${w[3]}</span></div></div>`).join('');
+const M=[["Deliver high-quality construction and infrastructure services meeting global standards.","Global-standard civil & highway execution."],["Provide skilled and reliable manpower across industries.","Skilled, dependable manpower supply."],["Ensure timely supply of premium construction materials.","On-time delivery of premium materials."],["Uphold customer satisfaction through ISO 9001:2015 standards.","Customer satisfaction through ISO standards."],["Continuously improve through innovation and accountability.","Innovation, improvement and accountability."]];
+const pg=document.getElementById('pg'),fx=document.getElementById('fx');
+pg.innerHTML=M.map((m,i)=>`<button class="pb${i?'':' on'}" data-i="${i}"><i>0${i+1}</i>${m[0]}</button>`).join('');
+pg.onclick=e=>{const b=e.target.closest('.pb');if(!b)return;pg.querySelectorAll('.pb').forEach(x=>x.classList.remove('on'));b.classList.add('on');fx.style.opacity=0;setTimeout(()=>{fx.textContent=`Active Focus 0${+b.dataset.i+1}: ${M[b.dataset.i][1]}`;fx.style.opacity=1},180)};
+fx.style.transition='opacity .2s';
+const K=["INFRASTRUCTURE EXCELLENCE","ISO 9001:2015 CERTIFIED","NATIONAL HIGHWAY PROJECTS","KHM READYMIX & DEVELOPERS","SKILLED MANPOWER SUPPLY"];
+const mk=K.map(k=>`<span>${k.replace('&','&amp;')}</span>`).join('');document.getElementById('mq').innerHTML=mk+mk;
+// reveal + counters + bars
+const cnt=el=>{const t=+el.dataset.count,s=performance.now();(function f(n){const p=Math.min((n-s)/1600,1);el.textContent=Math.round(t*(1-Math.pow(1-p,3)));p<1&&requestAnimationFrame(f)})(s)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('in');t.querySelectorAll('[data-count]').forEach(cnt);t.querySelectorAll('.bar').forEach(b=>b.firstElementChild.style.width=b.dataset.w);io.unobserve(t)}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// header, back-to-top, scrollspy
+const h=document.getElementById('hdr'),tp=document.getElementById('top'),L=[...document.querySelectorAll('nav a')];
+const sec=['home','about','services','why','contact'].map(id=>document.getElementById(id));
+addEventListener('scroll',()=>{h.classList.toggle('sc',scrollY>20);tp.classList.toggle('v',scrollY>700);let c=0;sec.forEach((s,i)=>{if(s.getBoundingClientRect().top<innerHeight*.4)c=i});L.forEach((a,i)=>a.classList.toggle('on',i==c))},{passive:true});
+tp.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+const nav=document.getElementById('nav');document.getElementById('bg').onclick=()=>nav.classList.toggle('o');nav.onclick=()=>nav.classList.remove('o');
+const currentYear=new Date().getFullYear();
+document.getElementById('yr').textContent=currentYear;
+// email: Gmail compose on desktop (works without a mail app), native mail app on phones
+const MAIL='info.soveeenterprises@gmail.com',mob=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+const gm=(su,b)=>`https://mail.google.com/mail/?view=cm&fs=1&to=${MAIL}&su=${encodeURIComponent(su||'')}&body=${encodeURIComponent(b||'')}`;
+function openMail(su,b){if(mob){location.href=`mailto:${MAIL}?subject=${encodeURIComponent(su)}&body=${encodeURIComponent(b)}`}else{window.open(gm(su,b),'_blank','noopener')||(location.href=gm(su,b))}}
+if(!mob)document.querySelectorAll('a[href^="mailto:"]').forEach(a=>{const u=new URL(a.href);a.href=gm(u.searchParams.get('subject'),u.searchParams.get('body'));a.target='_blank';a.rel='noopener'});
+// form
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const f=e.target;let ok=true;
+f.querySelectorAll('[required]').forEach(i=>{const bad=!i.value.trim()||(i.type=='email'&&!/^\S+@\S+\.\S+$/.test(i.value));i.closest('label').classList.toggle('er',bad);if(bad)ok=false});
+if(!ok)return;const v=n=>f.elements[n].value.trim();
+const body=`Name: ${v('n')}\nCompany: ${v('c')}\nEmail: ${v('e')}\nPhone: ${v('p')}\nService: ${v('s')}\n\n${v('m')}`;
+document.getElementById('ok').classList.add('sh2');
+openMail('Project Enquiry: '+v('s'),body);f.reset()});
+document.querySelectorAll('#f input,#f select,#f textarea').forEach(i=>i.addEventListener('input',()=>i.closest('label').classList.remove('er')));
+</script>
+</body>
+</html>
